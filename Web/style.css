@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(49, 48, 48);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+    color: darkgray;
+    line-height: 1.5;
+
+}
+
+h1 {
+    color: white;
+    background-color: darkblue;
+    text-align: center;
+    padding: 18px;
+    border: 2px solid darkblue;
+    margin-top: 35px;
+}
+
+h2 {
+    color: darkblue;
+    background-color: lightgrey;
+    padding: 10px;
+    border-left: 5px solid lightslategray;
+}
+
+h3 {
+    color: lightslategray;
+}
+
+p {
+    text-align: justify;
+    font-size: 16px;
+}
+
+ul {
+    line-height: 2;
+    background-color: white;
+    padding: 20px 40px;
+    border: 1px lightslategray;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+strong {
+    color: darkblue;
+}
