@@ -1,7 +1,7 @@
 # Final_tic_project
 groupe 16:
 
-Student 1: (This student is in another groupe_g 16, and did not participate in this group )
+Student 1: (This student is in another groupe_g 08, and did not participate in this group )
 Email: belaatiamani@gmail.com	
 name: Belaati	
 Last name : Amani  
